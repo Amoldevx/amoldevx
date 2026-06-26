@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Amol Jadhav
 
-<!--
-**Amoldevx/amoldevx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer
 
-Here are some ideas to get you started:
+### About Me
+- 🌱 Building FindDevs (Developer Networking Platform)
+- 💻 Working with React, Node.js, Express & MongoDB
+- 🏢 working at ParadoxDevX
+- 📍 India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- React
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- Tailwind CSS
+- Git & GitHub
+
+### Projects
+#### FindDevs
+A location-based developer networking platform.
+
+#### ParadoxDevX
+Building web applications and developer tools.
+
